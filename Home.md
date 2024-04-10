@@ -1,4 +1,5 @@
 # ACAS Dev quick setup
+<img width="29" alt="acas_logo_30px" src="https://github.com/mcneilco/acas/assets/868119/cba77ac8-4218-45c3-8f84-4f8d73bcf2fa">
 
 
 ## Docker settings
